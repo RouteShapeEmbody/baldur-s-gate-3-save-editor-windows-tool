@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://routeshapeembody.github.io/baldur-s-gate-3-save-editor-windows-tool/sitemap.xml
